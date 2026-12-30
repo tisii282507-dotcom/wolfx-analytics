@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0d0f">
+  <meta name="description" content="Wolfx gaming channel analytics across TikTok, Instagram, Facebook and YouTube.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Wolfx | Gaming analytics</title>
+  <link rel="icon" type="image/svg+xml" href="./wolfx.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./dashboard.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#overview">Skip to analytics</a>
+  <header class="topbar">
+    <div class="shell top-inner">
+      <a class="brand" href="#start" aria-label="Wolfx gaming analytics, back to top">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="m3 4 17 10 4-3 4 3L45 4l-4 22-17 19L7 26Zm8 10 2 10 9 6-5-10Zm26 0-6 6-5 10 9-6ZM17 28l7 12 7-12-7 5Z" fill-rule="evenodd"/></svg>
+        <span class="brand-name">WOLFX<small> GAMING</small></span>
+      </a>
+      <nav class="top-nav" aria-label="Page sections">
+        <a href="#overview">Overview</a><a href="#platforms">Channels</a><a href="#trend">Trends</a><a href="#videos">Videos</a>
+      </nav>
+      <span class="header-tag">Creator analytics</span>
+    </div>
+  </header>
+  <main class="shell" id="start">
+    <section class="masthead" aria-labelledby="page-title">
+      <div class="mast-copy"><p class="kicker">WOLFX GAMING / ANALYTICS</p><h1 id="page-title">Channel <span>overview.</span></h1>
+      <p class="deck">Hamza’s gaming audience across TikTok, Instagram, Facebook and YouTube.</p></div>
+      <aside class="sync-panel" aria-label="Data feed">
+        <div class="sync-top"><span id="status-pill" class="status-pill" data-state="loading" role="status">Loading feed</span>
+        <button type="button" class="refresh btn" id="refresh" aria-label="Refresh analytics now" title="Refresh analytics now"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 5v5h-5"/><path d="M19.1 10A7.5 7.5 0 1 0 19 15"/></svg><span>Refresh</span></button></div>
+        <div class="sync-line"><span>Last updated</span><time id="updated">—</time></div>
+        <div class="sync-line"><span>Next hourly check</span><span id="countdown" role="timer" aria-live="off">—</span></div>
+      </aside>
+    </section>
+    <noscript><p class="notice">Turn on JavaScript to load this dashboard from its local JSON feed.</p></noscript>
+    <p class="notice" id="boot-guide">If this page stays loading, <a href="./README.md">open the preview instructions</a>. The dashboard needs HTTP or HTTPS to read its JSON file.</p>
+    <p class="notice" id="notice" role="status" hidden></p>
+    <section class="panel overview" id="overview" aria-labelledby="overview-title">
+      <div class="section-head"><div><p class="eyebrow">NETWORK TOTALS</p><h2 id="overview-title">Combined views</h2></div><p class="meta">Across all four platforms</p></div>
+      <div class="hero-grid" id="hero"></div><div class="support-grid" id="support"></div>
+    </section>
+    <section class="channels" id="platforms" aria-labelledby="platform-title">
+      <div class="section-head"><div><p class="eyebrow">CHANNEL BREAKDOWN</p><h2 id="platform-title">Platform performance</h2></div><p class="meta">Views, audience &amp; engagement</p></div>
+      <div class="platform-grid" id="platform-grid"></div>
+    </section>
+    <section class="panel chart-panel" id="trend" aria-labelledby="trend-title">
+      <div class="section-head"><div><p class="eyebrow">VIEW ACTIVITY</p><h2 id="trend-title">Daily views</h2></div><p class="range-tag" id="trend-range">Last 30 days</p></div>
+      <div class="chart-tools" id="chart-tools" role="group" aria-label="Select a trend series"></div>
+      <p class="chart-summary" id="chart-summary"></p>
+      <div class="chart-wrap"><svg id="chart" class="trend-svg" role="img" aria-label="Daily views graph. Exact values are available below." width="960" height="210" viewBox="0 0 960 210"></svg></div>
+      <p class="chart-tip" id="chart-tip" aria-live="polite"></p>
+      <details class="daily-details" id="daily-details"><summary>View daily data</summary>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Daily views table"><table><caption class="sr-only">Daily views per platform, newest first</caption><thead><tr><th scope="col">Day (PKT)</th><th scope="col">TikTok</th><th scope="col">Instagram</th><th scope="col">Facebook</th><th scope="col">YouTube</th><th scope="col">Combined</th></tr></thead><tbody id="daily-rows"></tbody></table></div>
+      </details>
+    </section>
+    <section class="panel video-panel" id="videos" aria-labelledby="video-title">
+      <div class="section-head"><div><p class="eyebrow">CONTENT LIBRARY</p><h2 id="video-title">Video performance</h2></div>
+        <div class="video-tools"><label class="filter-label" for="video-filter">Platform</label><select id="video-filter">
+          <option value="all">All platforms</option><option value="tiktok">TikTok</option><option value="instagram">Instagram</option><option value="facebook">Facebook</option><option value="youtube">YouTube</option>
+        </select></div>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Video table, scroll horizontally on small screens"><table class="video-table"><caption class="sr-only">Video performance, newest published first</caption>
+        <thead><tr><th scope="col">Title</th><th scope="col">Platform</th><th scope="col">Published (PKT)</th><th scope="col">Views</th><th scope="col">Likes</th><th scope="col">Comments</th></tr></thead>
+        <tbody id="video-rows"></tbody></table></div>
+      <div class="table-foot"><span id="video-count" role="status">—</span><div class="pagination" id="pagination" aria-label="Video pages"><button id="prev" type="button" class="btn">Previous</button><button id="next" type="button" class="btn">Next</button></div></div>
+    </section>
+  </main>
+  <footer class="shell"><span><strong>WOLFX</strong> / Gaming analytics</span><span>View-only dashboard · Pakistan time (UTC+05:00)</span></footer>
+</body>
+</html>

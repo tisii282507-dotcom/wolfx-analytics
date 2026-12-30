@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:46:43+05:00",
+  "updated_at": "2026-12-30T22:26:42+05:00",
   "platforms": {
     "tiktok": {
       "handle": "@tisii_gaming",
@@ -30,7 +30,7 @@
     },
     "youtube": {
       "handle": "@Wolfx-gaming-q8h",
-      "followers": 14,
+      "followers": 15,
       "views_24h": null,
       "views_7d": null,
       "views_30d": null,
@@ -39,6 +39,42 @@
     }
   },
   "videos": [
+    {
+      "platform": "youtube",
+      "title": "Landing ke baad seedha fight 😭🔥 116 kills wali game ka crazy moment! #PUBGMobile #Shorts",
+      "url": "https://youtube.com/shorts/I1SVmOPS2WE",
+      "published_at": "2026-12-30T17:00:00+05:00",
+      "views": 907,
+      "likes": 15,
+      "comments": 0
+    },
+    {
+      "platform": "instagram",
+      "title": "Landing ke baad seedha fight shuru ho gayi 😭🔥 116 kills wali game ka ek crazy moment! #PUBGMobile #PUBG #Gaming #TisiiGaming #Shorts",
+      "url": "https://www.instagram.com/wolfxgamingxd/reel/DhklWpypo8t/",
+      "published_at": "2026-12-30T16:50:22+05:00",
+      "views": 126,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "platform": "facebook",
+      "title": "Landing ke baad seedha fight shuru ho gayi 😭🔥 116 kills wali game ka ek crazy moment! #PUBGMobile #PUBG #Gaming #TisiiGaming #Shorts",
+      "url": "https://www.facebook.com/reel/2057966618207898",
+      "published_at": "2026-12-30T16:52:33+05:00",
+      "views": null,
+      "likes": null,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "Landing ke baad seedha fight shuru ho gayi 😭🔥 116 kills wali game ka ek crazy moment! #PUBGMobile #PUBG #Gaming #TisiiGaming #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725064239643184385",
+      "published_at": "2026-12-30T17:00:00+05:00",
+      "views": 83,
+      "likes": 1,
+      "comments": 0
+    },
     {
       "platform": "facebook",
       "title": "Insane PUBG Mobile Clutch 🔥 #PUBGMOBILE #Gaming #Shorts",

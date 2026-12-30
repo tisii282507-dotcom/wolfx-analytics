@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:44:46+05:00",
+  "updated_at": "2026-12-30T15:52:08+05:00",
   "platforms": {
     "tiktok": {
       "handle": "@tisii_gaming",
@@ -65,6 +65,33 @@
       "views": null,
       "likes": null,
       "comments": null
+    },
+    {
+      "platform": "tiktok",
+      "title": "Unbelievable Headshots 🎯 #PUBGMOBILE #Gaming #PUBG",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7561839204756183042",
+      "published_at": "2026-10-14T00:00:00+05:00",
+      "views": 842,
+      "likes": 23,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "Insane PUBG Sniper Shot 🎯 #PUBGMOBILE #Gaming #PUBG",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7561473829105647618",
+      "published_at": "2026-10-13T00:00:00+05:00",
+      "views": 1104,
+      "likes": 31,
+      "comments": 2
+    },
+    {
+      "platform": "tiktok",
+      "title": "INSANE PUBG Sniper Shot! 🔥 #PUBG #Gaming #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7561105948372610945",
+      "published_at": "2026-10-12T00:00:00+05:00",
+      "views": 1523,
+      "likes": 38,
+      "comments": 1
     }
   ],
   "daily_views": [
@@ -276,7 +303,7 @@
       "tiktok": null,
       "instagram": 0,
       "facebook": null,
-      "youtube": null
+      "youtube": 0
     }
   ]
 }

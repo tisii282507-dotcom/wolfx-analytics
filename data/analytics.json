@@ -1,60 +1,321 @@
 {
-  "updated_at": "2026-12-31T09:18:29+05:00",
+  "updated_at": "2027-01-02T14:26:49+05:00",
   "platforms": {
     "tiktok": {
       "handle": "@tisii_gaming",
-      "followers": 13,
-      "views_24h": 84,
-      "views_7d": 84,
-      "views_30d": 84,
-      "likes_7d": 1,
-      "likes_30d": 1
+      "followers": 14,
+      "views_24h": 246,
+      "views_7d": 814,
+      "views_30d": 814,
+      "likes_7d": 15,
+      "likes_30d": 15
     },
     "instagram": {
       "handle": "@wolfxgamingxd",
-      "followers": 1,
-      "views_24h": 146,
-      "views_7d": 146,
-      "views_30d": 146,
-      "likes_7d": 1,
-      "likes_30d": 1
+      "followers": 2,
+      "views_24h": 3091,
+      "views_7d": 6250,
+      "views_30d": 6250,
+      "likes_7d": 15,
+      "likes_30d": 15
     },
     "facebook": {
       "handle": "Tisii Gaming",
       "followers": 3,
-      "views_24h": null,
-      "views_7d": null,
-      "views_30d": null,
-      "likes_7d": null,
-      "likes_30d": null
+      "views_24h": 972,
+      "views_7d": 1855,
+      "views_30d": 1856,
+      "likes_7d": 3,
+      "likes_30d": 3
     },
     "youtube": {
       "handle": "@Wolfx-gaming-q8h",
-      "followers": 15,
-      "views_24h": 1261,
-      "views_7d": 1261,
-      "views_30d": 1261,
-      "likes_7d": 18,
-      "likes_30d": 18
+      "followers": 16,
+      "views_24h": 69,
+      "views_7d": 1993,
+      "views_30d": 1993,
+      "likes_7d": 24,
+      "likes_30d": 24
     }
   },
   "videos": [
+    {
+      "platform": "instagram",
+      "title": "100 KILLS! 🔥 Insane Opening #PUBGMobile #Shorts",
+      "url": "https://www.instagram.com/reel/Dhr1Z6HJfxZ/",
+      "published_at": "2027-01-02T12:25:06+05:00",
+      "views": 149,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "platform": "facebook",
+      "title": "100 KILLS! 🔥 Insane Opening #PUBGMobile #Shorts",
+      "url": null,
+      "published_at": "2027-01-02T12:05:00+05:00",
+      "views": 227,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "100 KILLS! 🔥 Insane Opening #PUBGMobile #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7726016122843327510",
+      "published_at": "2027-01-02T11:41:00+05:00",
+      "views": 18,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "platform": "instagram",
+      "title": "Squad Fight! 💀 Sniper Mode #PUBGMobile #Shorts",
+      "url": "https://www.instagram.com/reel/DhqLAXXJfGk/",
+      "published_at": "2027-01-01T20:55:30+05:00",
+      "views": 1441,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "Squad Fight! 💀 Sniper Mode #PUBGMobile #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725800736245210390",
+      "published_at": "2027-01-01T20:31:00+05:00",
+      "views": 88,
+      "likes": 3,
+      "comments": 0
+    },
+    {
+      "platform": "facebook",
+      "title": "Squad Fight! 💀 Sniper Mode #PUBGMobile #Shorts",
+      "url": "https://www.facebook.com/reel/2570901280099838",
+      "published_at": "2027-01-01T20:10:00+05:00",
+      "views": 235,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "platform": "instagram",
+      "title": "BEST SNIPER! 🎯 #PUBGMobile #Shorts",
+      "url": "https://www.instagram.com/reel/Dhp2FUuJKgP/",
+      "published_at": "2027-01-01T17:52:36+05:00",
+      "views": 142,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "BEST SNIPER! 🎯 #PUBGMobile #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725756489138973970",
+      "published_at": "2027-01-01T17:34:00+05:00",
+      "views": 65,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "platform": "youtube",
+      "title": "BEST SNIPER! 🎯 #PUBGMobile #Shorts",
+      "url": "https://youtube.com/shorts/wBBNN1RrIkc",
+      "published_at": "2027-01-01T17:28:00+05:00",
+      "views": 69,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "platform": "facebook",
+      "title": "BEST SNIPER! 🎯 #PUBGMobile #Shorts",
+      "url": "https://www.facebook.com/reel/1838797554014110",
+      "published_at": "2027-01-01T17:10:00+05:00",
+      "views": 235,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "Rooftop Sniper! 🔥 #PUBGMobile #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725720780085620242",
+      "published_at": "2027-01-01T15:11:00+05:00",
+      "views": 75,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "platform": "instagram",
+      "title": "Rooftop Sniper! 🔥 #PUBGMobile #Shorts",
+      "url": "https://www.instagram.com/reel/DhphfhlJ59A/",
+      "published_at": "2027-01-01T14:52:53+05:00",
+      "views": 1359,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "platform": "facebook",
+      "title": "Rooftop Sniper! 🔥 #PUBGMobile #Shorts",
+      "url": "https://www.facebook.com/reel/1861687475058090",
+      "published_at": "2027-01-01T14:29:00+05:00",
+      "views": 275,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "SNIPER OPENING! 🔥 Best Outfit #PUBGMobile #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725738505103478017",
+      "published_at": "2027-01-01T12:31:00+05:00",
+      "views": 101,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "platform": "facebook",
+      "title": "SNIPER OPENING! 🔥 Best Outfit #PUBGMobile #Shorts",
+      "url": "https://www.facebook.com/reel/2327509811143972",
+      "published_at": "2027-01-01T12:10:00+05:00",
+      "views": 261,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "platform": "instagram",
+      "title": "SNIPER OPENING! 🔥 Best Outfit #PUBGMobile #Shorts",
+      "url": "https://www.instagram.com/reel/DhpNVvFJJKC/",
+      "published_at": "2027-01-01T11:57:08+05:00",
+      "views": 1337,
+      "likes": 5,
+      "comments": 0
+    },
+    {
+      "platform": "facebook",
+      "title": "Squad Wipe! 😈 112 KILLS #PUBGMobile #Shorts",
+      "url": "https://www.facebook.com/reel/2168447460702442",
+      "published_at": "2026-12-31T21:12:46+05:00",
+      "views": null,
+      "likes": null,
+      "comments": null
+    },
+    {
+      "platform": "tiktok",
+      "title": "Squad Wipe! 😈 112 KILLS #PUBGMobile #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725498543959543058",
+      "published_at": "2026-12-31T21:00:00+05:00",
+      "views": 84,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "platform": "instagram",
+      "title": "Squad Wipe! 😈 112 KILLS #PUBGMobile #Shorts",
+      "url": "https://www.instagram.com/reel/Dhnh7yipziN/",
+      "published_at": "2026-12-31T20:18:41+05:00",
+      "views": 136,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "112 KILLS! 💀 Craziest Moment #PUBGMobile #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725452580729523463",
+      "published_at": "2026-12-31T18:01:00+05:00",
+      "views": 82,
+      "likes": 3,
+      "comments": 0
+    },
+    {
+      "platform": "instagram",
+      "title": "112 KILLS! 💀 Craziest Moment #PUBGMobile #Shorts",
+      "url": "https://www.instagram.com/reel/DhnRZarJwJS/",
+      "published_at": "2026-12-31T17:54:14+05:00",
+      "views": 152,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "platform": "facebook",
+      "title": "112 KILLS! 💀 Craziest Moment #PUBGMobile #Shorts",
+      "url": "https://www.facebook.com/reel/2133763943934540",
+      "published_at": "2026-12-31T17:32:05+05:00",
+      "views": null,
+      "likes": null,
+      "comments": null
+    },
+    {
+      "platform": "youtube",
+      "title": "112 KILLS! 💀 Craziest Moment #PUBGMobile #Shorts",
+      "url": "https://www.youtube.com/shorts/Y3WulQ9spQ4",
+      "published_at": "2026-12-31T16:38:00+05:00",
+      "views": 362,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "platform": "instagram",
+      "title": "Rooftop Fight! 🔥 112 KILLS #PUBGMobile #Shorts",
+      "url": "https://www.instagram.com/reel/Dhm98HLpIqf/",
+      "published_at": "2026-12-31T15:04:01+05:00",
+      "views": 1263,
+      "likes": 4,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "Rooftop Fight! 🔥 112 KILLS #PUBGMobile #Shorts",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725400925837282566",
+      "published_at": "2026-12-31T14:41:00+05:00",
+      "views": 81,
+      "likes": 1,
+      "comments": 1
+    },
+    {
+      "platform": "facebook",
+      "title": "Rooftop Fight! 🔥 112 KILLS #PUBGMobile #Shorts",
+      "url": "https://www.facebook.com/reel/1713554494102909",
+      "published_at": "2026-12-31T14:24:08+05:00",
+      "views": null,
+      "likes": null,
+      "comments": null
+    },
+    {
+      "platform": "instagram",
+      "title": "112 KILLS! 🔥 Insane Opening Fight #PUBGMobile #Reels #Gaming",
+      "url": "https://www.instagram.com/reel/DhmsdopJOrY/",
+      "published_at": "2026-12-31T12:31:18+05:00",
+      "views": 123,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "platform": "tiktok",
+      "title": "112 KILLS! 🔥 Insane Opening Fight #PUBGMobile #PUBG #Gaming",
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725363094142192917",
+      "published_at": "2026-12-31T12:14:00+05:00",
+      "views": 132,
+      "likes": 3,
+      "comments": 0
+    },
+    {
+      "platform": "facebook",
+      "title": "112 KILLS! 🔥 Insane Opening Fight #PUBGMobile #Gaming #Shorts",
+      "url": "https://www.facebook.com/reel/1897039781636018",
+      "published_at": "2026-12-31T11:46:05+05:00",
+      "views": null,
+      "likes": null,
+      "comments": null
+    },
     {
       "platform": "youtube",
       "title": "Landing ke baad seedha fight 😭🔥 116 kills wali game ka crazy moment! #PUBGMobile #Shorts",
       "url": "https://youtube.com/shorts/I1SVmOPS2WE",
       "published_at": "2026-12-30T17:00:00+05:00",
-      "views": 1261,
-      "likes": 18,
+      "views": 1562,
+      "likes": 19,
       "comments": 0
     },
     {
-      "platform": "instagram",
+      "platform": "tiktok",
       "title": "Landing ke baad seedha fight shuru ho gayi 😭🔥 116 kills wali game ka ek crazy moment! #PUBGMobile #PUBG #Gaming #TisiiGaming #Shorts",
-      "url": "https://www.instagram.com/wolfxgamingxd/reel/DhklWpypo8t/",
-      "published_at": "2026-12-30T16:50:22+05:00",
-      "views": 146,
-      "likes": 1,
+      "url": "https://www.tiktok.com/@tisii_gaming/video/7725064239643184385",
+      "published_at": "2026-12-30T17:00:00+05:00",
+      "views": 88,
+      "likes": 2,
       "comments": 0
     },
     {
@@ -67,18 +328,18 @@
       "comments": 0
     },
     {
-      "platform": "tiktok",
+      "platform": "instagram",
       "title": "Landing ke baad seedha fight shuru ho gayi 😭🔥 116 kills wali game ka ek crazy moment! #PUBGMobile #PUBG #Gaming #TisiiGaming #Shorts",
-      "url": "https://www.tiktok.com/@tisii_gaming/video/7725064239643184385",
-      "published_at": "2026-12-30T17:00:00+05:00",
-      "views": 84,
+      "url": "https://www.instagram.com/wolfxgamingxd/reel/DhklWpypo8t/",
+      "published_at": "2026-12-30T16:50:22+05:00",
+      "views": 148,
       "likes": 1,
       "comments": 0
     },
     {
       "platform": "facebook",
       "title": "Insane PUBG Mobile Clutch 🔥 #PUBGMOBILE #Gaming #Shorts",
-      "url": null,
+      "url": "https://www.facebook.com/reel/4547134298935375",
       "published_at": "2026-10-24T00:00:00+05:00",
       "views": null,
       "likes": null,
@@ -87,17 +348,8 @@
     {
       "platform": "facebook",
       "title": "This Lobby Was Mine 💀 #PUBGMobile #PUBG #Gaming",
-      "url": null,
+      "url": "https://www.facebook.com/reel/1119650103887965",
       "published_at": "2026-10-14T00:00:00+05:00",
-      "views": null,
-      "likes": null,
-      "comments": null
-    },
-    {
-      "platform": "facebook",
-      "title": "They Picked the Wrong Fight 😈 #PUBGMobile #PUBG #Gaming",
-      "url": null,
-      "published_at": "2026-10-10T00:00:00+05:00",
       "views": null,
       "likes": null,
       "comments": null
@@ -128,16 +380,18 @@
       "views": 1523,
       "likes": 38,
       "comments": 1
+    },
+    {
+      "platform": "facebook",
+      "title": "They Picked the Wrong Fight 😈 #PUBGMobile #PUBG #Gaming",
+      "url": "https://www.facebook.com/reel/1385223330307922",
+      "published_at": "2026-10-10T00:00:00+05:00",
+      "views": null,
+      "likes": null,
+      "comments": null
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-12-02",
-      "tiktok": 0,
-      "instagram": 0,
-      "facebook": null,
-      "youtube": 0
-    },
     {
       "date": "2026-12-03",
       "tiktok": 0,
@@ -309,7 +563,7 @@
     {
       "date": "2026-12-27",
       "tiktok": 0,
-      "instagram": 0,
+      "instagram": 2,
       "facebook": null,
       "youtube": 0
     },
@@ -329,16 +583,30 @@
     },
     {
       "date": "2026-12-30",
-      "tiktok": 84,
-      "instagram": 126,
+      "tiktok": 101,
+      "instagram": 219,
       "facebook": null,
-      "youtube": 1261
+      "youtube": 1440
     },
     {
       "date": "2026-12-31",
-      "tiktok": null,
-      "instagram": null,
+      "tiktok": 55,
+      "instagram": 2025,
       "facebook": null,
+      "youtube": 364
+    },
+    {
+      "date": "2027-01-01",
+      "tiktok": 329,
+      "instagram": 4279,
+      "facebook": 1067,
+      "youtube": 69
+    },
+    {
+      "date": "2027-01-02",
+      "tiktok": 18,
+      "instagram": 149,
+      "facebook": 227,
       "youtube": null
     }
   ]
